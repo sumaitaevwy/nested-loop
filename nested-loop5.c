@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main(){
+int i,k,j;
+for(i=5;i>=1;i=i-1){
+for(k=0;k<5-i;k=k+1){
+printf(" ");
+}
+for(j=1;j<=i;j=j+1){
+printf("*");
+}
+printf("\n");
+}
+return 0;
+
+}
